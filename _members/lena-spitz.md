@@ -1,8 +1,8 @@
 ---
 name: Lena Spitz
-image: images/team/default.png
+image: images/team/alumni.png
 role: md
-alumni: false
+alumni: true
 ---
 
 Lena Spitz (cand. med.)
