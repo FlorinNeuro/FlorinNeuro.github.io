@@ -751,6 +751,20 @@
   orcid: 0000-0001-8276-2508
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.31234/osf.io/tv49d
+  title: Pre-target neural oscillations predict variability in the detection of small
+    pitch changes
+  authors:
+  - Esther Florin
+  - Dominique T Vuvan
+  - Isabelle Peretz
+  - Sylvain Baillet
+  publisher: Society for the Improvement of Psychological Science
+  date: '2020-02-12'
+  link: https://doi.org/hbbm94
+  orcid: 0000-0001-8276-2508
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1016/J.NEUROIMAGE.2020.116518
   title: "Characterization of information processing in the subthalamic area of Parkinson\u2019\
     s patients"
