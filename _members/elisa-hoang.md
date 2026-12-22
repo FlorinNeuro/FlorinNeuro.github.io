@@ -1,6 +1,6 @@
 ---
 name: Elisa Hoang
-image: images/team/default.png
+image: images/team/alumni.png
 role: undergrad-master
 alumni: true
 links:
